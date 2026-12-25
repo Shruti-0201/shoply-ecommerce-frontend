@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F4F6"/>
+  <g transform="translate(200, 180)">
+    <rect x="25" y="60" width="150" height="150" rx="20" stroke="#9CA3AF" stroke-width="8" fill="#E5E7EB"/>
+    <path d="M65 60V40C65 23.4315 78.4315 10 95 10H105C121.569 10 135 23.4315 135 40V60" stroke="#9CA3AF" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="100" cy="120" r="14" fill="#9CA3AF"/>
+    <path d="M60 175C75 155 125 155 140 175" stroke="#9CA3AF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#6B7280" text-anchor="middle" letter-spacing="0.5">Product Image Unavailable</text>
+  <text x="300" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#9CA3AF" text-anchor="middle">Shoply Catalogue</text>
+</svg>
